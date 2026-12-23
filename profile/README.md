@@ -1,3 +1,5 @@
+**English** · [简体中文](https://github.com/XboticsTech/.github/blob/main/profile/README.zh-CN.md)
+
 <img width="2172" height="366" alt="Xbotics — Built by Developers, For Developers" src="https://raw.githubusercontent.com/XboticsTech/.github/main/profile/xbotics-banner.png" />
 
 Xbotics builds humanoid robots and tools for developing, simulating and deploying robot control software.
