@@ -24,3 +24,10 @@ As a full-stack developer and manufacturer of humanoid robots, We possess well-d
 | [pnd_rl_gym](https://github.com/pndbotics/pnd_rl_gym) | Public pnd humanoid robot Adam training env based on legged gym |
 | [pnd_adam_ros2_publish](https://github.com/pndbotics/pnd_adam_ros2_publish) | ROS2 deployment package for publishing real-time motion commands to Adam. Enables control of body posture, height, upper limbs, and fingers through Xbox-activated data transmission mode. |
 | [adam_u_isaac_lab](https://github.com/pndbotics/adam_u_isaac_lab) | This repository provides a minimal example of loading the Adam into Isaac Lab and running simple RL training tasks. It is intended as a starting point for robot manipulation with Isaac Lab — both the RL algorithm and the environment design can (and should) be further extended. |
+
+## Actuator
+
+| Title | Description |
+|-------|-------------|
+| [pnd_actuator_sdk_cpp](https://github.com/XboticsTech/pnd_actuator_sdk_cpp) | C++ SDK for PNDrive actuator discovery, configuration, motion commands and real-time feedback. |
+| [pnd_actuator_sdk_python](https://github.com/XboticsTech/pnd_actuator_sdk_python) | Python SDK for PNDrive actuator discovery, group commands and feedback, with bundled native libraries. |
