@@ -18,59 +18,61 @@ Our work spans the following areas.
 
 <table>
   <thead>
-    <tr><th>Category</th><th>Title</th><th>Description</th></tr>
+    <tr><th>Category</th><th>Area</th><th>Project</th><th>Description</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">Actuator</td>
-      <td><a href="https://github.com/XboticsTech/xbotics_actuator_sdk_cpp">xbotics_actuator_sdk_cpp</a></td>
-      <td>Prebuilt Xbotics C++ SDK for Linux x86_64, ARM64 and ARMv7, with API headers and a <a href="https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki">Wiki</a>.</td>
+      <td rowspan="2"><strong>Actuator</strong></td>
+      <td rowspan="2">SDK</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_actuator_sdk_cpp">C++ Actuator SDK</a></td>
+      <td>Control actuators with prebuilt Linux libraries for x86_64, ARM64 and ARMv7. <a href="https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki">Wiki</a></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/XboticsTech/xbotics_actuator_sdk_python">xbotics_actuator_sdk_python</a></td>
-      <td>Xbotics Python SDK for actuator discovery, group commands and feedback, with bundled native libraries.</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_actuator_sdk_python">Python Actuator SDK</a></td>
+      <td>Discover actuators, send group commands and read feedback with bundled native libraries.</td>
     </tr>
     <tr>
-      <td rowspan="2">Robot SDK</td>
-      <td><a href="https://github.com/XboticsTech/xbotics_sdk_python">xbotics_sdk_python</a></td>
-      <td>Python interface for Xbotics SDK</td>
+      <td rowspan="9"><strong>Robot</strong></td>
+      <td rowspan="2">SDK &amp; Interfaces</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_sdk_python">Python Robot SDK</a></td>
+      <td>Read robot state and send low-level commands over DDS.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/XboticsTech/xbotics_ros2">xbotics_ros2</a></td>
-      <td>ROS 2 integration for Xbotics Adam robots using CycloneDDS for direct communication and control.</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_ros2">ROS 2 Interface</a></td>
+      <td>Communicate with Adam directly through ROS 2 and CycloneDDS.</td>
     </tr>
     <tr>
       <td>Models</td>
-      <td><a href="https://github.com/XboticsTech/xbotics_models">xbotics_models</a></td>
-      <td>This repository contains Xbotics model files for simulation and control, including URDF/MJCF descriptions, mesh assets, and more.</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_models">Robot Models</a></td>
+      <td>Use URDF, MJCF and mesh files for simulation and control.</td>
     </tr>
     <tr>
       <td>Simulation</td>
-      <td><a href="https://github.com/XboticsTech/xbotics_mujoco">xbotics_mujoco</a></td>
-      <td>MuJoCo simulation environment, supporting dual data modes (raw for training/simulation, scaled for real-world teleoperation) and integrated with ROS2 Humble for control and configuration.</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_mujoco">MuJoCo Simulator</a></td>
+      <td>Simulate Adam with ROS 2 Humble using raw training data or scaled teleoperation data.</td>
     </tr>
     <tr>
       <td rowspan="2">Reinforcement Learning</td>
-      <td><a href="https://github.com/XboticsTech/xbotics_rl_gym">xbotics_rl_gym</a></td>
-      <td>Training environment for Xbotics Adam humanoid robots based on Legged Gym.</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_rl_gym">Legged Gym Training</a></td>
+      <td>Train locomotion policies for Adam in Legged Gym.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/XboticsTech/adam_u_isaac_lab">adam_u_isaac_lab</a></td>
-      <td>This repository provides a minimal example of loading the Adam into Isaac Lab and running simple RL training tasks. It is intended as a starting point for robot manipulation with Isaac Lab — both the RL algorithm and the environment design can (and should) be further extended.</td>
+      <td><a href="https://github.com/XboticsTech/adam_u_isaac_lab">Adam-U in Isaac Lab</a></td>
+      <td>Load Adam-U in Isaac Lab and run a basic reinforcement learning task.</td>
     </tr>
     <tr>
       <td rowspan="2">Teleoperation</td>
-      <td><a href="https://github.com/XboticsTech/xbotics_teleoperation">xbotics_teleoperation</a></td>
-      <td>A ROS2-based motion capture retargeting system that converts human motion data to robot control commands using CasADi optimization. Supports real-time processing from Noitom mocap systems and provides both simulation preview and robot control capabilities for Adam SP/Adam U configurations.</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_teleoperation">Motion Retargeting</a></td>
+      <td>Retarget Noitom motion capture data with CasADi and preview or control Adam SP and Adam U in real time.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/XboticsTech/xbotics_adam_ros2_publish">xbotics_adam_ros2_publish</a></td>
-      <td>ROS2 deployment package for publishing real-time motion commands to Adam. Enables control of body posture, height, upper limbs, and fingers through Xbox-activated data transmission mode.</td>
+      <td><a href="https://github.com/XboticsTech/xbotics_adam_ros2_publish">ROS 2 Motion Publisher</a></td>
+      <td>Use an Xbox controller to start streaming posture, height, arm and finger commands to Adam.</td>
     </tr>
     <tr>
       <td>Deployment</td>
-      <td><a href="https://github.com/XboticsTech/adam_u_deploy">adam_u_deploy</a></td>
-      <td>DDS and ROS2 deployment package for Adam-U control. Provides real-time joint command and state communication for motion retargeting applications, supporting both hand-included and handless configurations of the Adam-U.</td>
+      <td><a href="https://github.com/XboticsTech/adam_u_deploy">Adam-U Deployment</a></td>
+      <td>Stream joint commands and state over DDS and ROS 2 for Adam-U configurations with or without hands.</td>
     </tr>
   </tbody>
 </table>
